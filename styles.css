@@ -1,4 +1,4 @@
-p:nth-child(odd){
+.highlight{
 	color:#00f;
 	background-color:#eee;
 	font-size:20px;
